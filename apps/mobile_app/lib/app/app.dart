@@ -1,0 +1,1 @@
+// Placeholder app shell for the Flutter application.

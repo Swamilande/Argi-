@@ -1,0 +1,1 @@
+// Placeholder app constants for the Flutter application.

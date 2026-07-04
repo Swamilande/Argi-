@@ -1,0 +1,1 @@
+// Placeholder theme configuration for the Flutter application.

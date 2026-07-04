@@ -1,0 +1,1 @@
+// Placeholder shadow definitions for the Flutter application.

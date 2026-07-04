@@ -1,0 +1,1 @@
+<!-- Placeholder for apps/mobile_app/lib/features/government_schemes/feature. -->

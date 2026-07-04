@@ -1,0 +1,1 @@
+<!-- Placeholder for backend/modules/marketplace/interfaces. -->

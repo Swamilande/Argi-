@@ -1,0 +1,1 @@
+// Placeholder color palette definition for the Flutter application.
